@@ -1,0 +1,122 @@
+{
+  "preferences": {
+    "coworkLegacyRootGrantsPruned": true,
+    "remoteToolsDeviceName": "telekom-ip",
+    "launchPreviewPersistedWorkspaces": [],
+    "launchPreviewSessionScopedSessions": [],
+    "errorReportsToIntakeLatched": true,
+    "coworkScheduledTasksEnabled": false,
+    "ccdScheduledTasksEnabled": false,
+    "epitaxyPrefs": {
+      "dframe-group-scopes": {},
+      "dframe-local-slice": {
+        "pinnedOrder": [],
+        "homeProjectsPinnedOrder": []
+      },
+      "dframe-code-sections": {
+        "bb21247f-f85b-4bfd-98f5-733cda4cf48c/fc302bb5-5585-4c5f-9d4e-916f878d8483": {
+          "sections": [
+            {
+              "id": "pinned",
+              "kind": "pinned",
+              "v": 2,
+              "name": "",
+              "order": 0,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            },
+            {
+              "id": "routines",
+              "kind": "routines",
+              "v": 2,
+              "name": "",
+              "order": 1,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": true,
+              "shown": false
+            },
+            {
+              "id": "sessions",
+              "kind": "sessions",
+              "v": 2,
+              "name": "",
+              "order": 2,
+              "sortBy": "recency",
+              "ascending": false,
+              "show": {
+                "metadata": false,
+                "emptyGroups": false,
+                "sideChats": false,
+                "slack": true
+              },
+              "collapsed": false,
+              "shown": true
+            }
+          ],
+          "migratedFrom": 1,
+          "prefsSeeded": true
+        }
+      },
+      "desktop-frame.paneStore.v1": {
+        "state": {
+          "extraPanesByMode": {},
+          "colWeightsByMode": {},
+          "rowSplit": 0.5,
+          "draftNonce": 0,
+          "lastPrimaryCodeSession": null
+        },
+        "version": 4
+      },
+      "starred-local-routines": [],
+      "starred-session-groups": [],
+      "starred-local-code-sessions": [],
+      "starred-cowork-spaces": []
+    },
+    "coworkWebSearchEnabled": true,
+    "coworkHipaaRestricted": false,
+    "orgWorkAcrossAppsDisabled": true,
+    "coworkPreferredBrowser": "built_in",
+    "coworkBrowserToolsEnabled": false,
+    "coworkModelAutoFallbackByAccount": {
+      "bb21247f-f85b-4bfd-98f5-733cda4cf48c": true
+    },
+    "customShortcutsLatched": true,
+    "bypassPermissionsGateByAccount": {
+      "bb21247f-f85b-4bfd-98f5-733cda4cf48c": false
+    }
+  },
+  "coworkUserFilesPath": "/home/david/Claude",
+  "mcpServers": {
+      "filesystem": {
+        "command": "/usr/bin/flatpak-spawn",
+        "args": [
+          "--host",
+          "--directory=/var/home/david",
+          "--env=PATH=/home/linuxbrew/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin",
+          "npx",
+          "-y",
+          "@modelcontextprotocol/server-filesystem",
+          "/home/david/Documents",
+          "/home/david/Documents/Projects"
+        ],
+        "env": {
+          "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/flatpak/bus"
+        }
+      }
+    }
+}
